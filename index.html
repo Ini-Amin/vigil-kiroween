@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Vigil</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="hero">
+        <p class="eyebrow">Kiroween 2026 · Costume Contest</p>
+        <h1>Vigil</h1>
+        <p class="lede">A digital legacy keeper for the messages, instructions, and small files your people should receive if you go silent.</p>
+      </header>
+
+      <section class="grid" aria-label="Vigil dashboard">
+        <article class="panel status-panel">
+          <div class="candle" aria-hidden="true">
+            <div class="flame"></div>
+            <div class="wick"></div>
+            <div class="wax"><span id="waxFill"></span></div>
+          </div>
+          <p class="label">Current state</p>
+          <h2 id="stateTitle">Protected</h2>
+          <p id="stateText">Your keepers cannot open sealed bequests yet.</p>
+          <dl class="facts">
+            <div><dt>Next check-in due</dt><dd id="dueText">-</dd></div>
+            <div><dt>Release if silent</dt><dd id="releaseText">-</dd></div>
+            <div><dt>Time remaining</dt><dd id="remainingText">-</dd></div>
+          </dl>
+          <div class="actions">
+            <button id="checkInBtn" class="primary">Check in now</button>
+            <button id="advanceDayBtn">Simulate +1 day</button>
+            <button id="advanceWeekBtn">Simulate +7 days</button>
+            <button id="resetBtn" class="ghost">Reset demo</button>
+          </div>
+          <label class="field">
+            <span>Check-in interval</span>
+            <select id="intervalSelect">
+              <option value="1">1 day demo</option>
+              <option value="7" selected>7 days</option>
+              <option value="30">30 days</option>
+            </select>
+          </label>
+        </article>
+
+        <article class="panel">
+          <h2>Create a bequest</h2>
+          <form id="bequestForm">
+            <label class="field"><span>Title</span><input name="title" required placeholder="For Maya, if I disappear" /></label>
+            <label class="field"><span>Keeper name</span><input name="keeper" required placeholder="Maya" /></label>
+            <label class="field"><span>Keeper email</span><input name="email" type="email" placeholder="maya@example.com" /></label>
+            <label class="field"><span>Sealed message</span><textarea name="message" rows="5" required placeholder="Write what your keeper should receive after release."></textarea></label>
+            <button class="primary" type="submit">Seal bequest</button>
+          </form>
+        </article>
+      </section>
+
+      <section class="panel">
+        <div class="section-head">
+          <div>
+            <h2>Bequests</h2>
+            <p>Sealed items stay unreadable in keeper view until the release state is reached.</p>
+          </div>
+          <div class="actions compact">
+            <button id="exportBtn">Export backup</button>
+            <label class="import-label">Import backup<input id="importInput" type="file" accept="application/json" /></label>
+          </div>
+        </div>
+        <div id="bequestList" class="cards"></div>
+      </section>
+
+      <section class="panel">
+        <h2>Keeper view</h2>
+        <p>Judges can use the simulation buttons to cross the grace period and watch sealed bequests open.</p>
+        <label class="field inline"><span>Keeper</span><select id="keeperSelect"></select></label>
+        <div id="keeperList" class="cards"></div>
+      </section>
+    </main>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

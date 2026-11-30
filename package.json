@@ -1,0 +1,1 @@
+{"name":"vigil-kiroween","private":true,"scripts":{"start":"python3 -m http.server 4173","test":"node --test tests/*.test.mjs"},"type":"module","version":"0.1.0"}
