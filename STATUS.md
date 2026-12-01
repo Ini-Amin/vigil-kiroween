@@ -10,8 +10,7 @@ Done:
 - Kiro specs, steering, and hooks under `.kiro/`.
 - README, MIT license, Devpost draft, video script, and recording checklist.
 
-In progress:
-- Kiro credit request form submission via browser. Didit remains user-only if Devpost approves the request and sends the ID-check email.
+- Kiro credit request submitted 2026-12-01 07:07 WIB; confirmation recorded. Didit remains user-only if Devpost approves the request and sends the ID-check email.
 
 Not done:
 - YouTube upload.
