@@ -2,6 +2,12 @@
 
 Vigil is a digital legacy keeper built for Kiroween 2026. It lets a user seal bequests for trusted keepers, set a check-in interval, and release those bequests only after silence crosses a grace period.
 
+## Live demo
+https://ini-amin.github.io/vigil-kiroween/
+
+## Repository
+https://github.com/Ini-Amin/vigil-kiroween
+
 ## Demo flow
 1. Create a bequest for a keeper.
 2. Use the simulation controls to move time forward.

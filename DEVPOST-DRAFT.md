@@ -1,5 +1,9 @@
 # Devpost draft: Vigil
 
+## Links
+- Demo: https://ini-amin.github.io/vigil-kiroween/
+- Repository: https://github.com/Ini-Amin/vigil-kiroween
+
 ## Tagline
 A calm digital legacy keeper that releases sealed bequests only after silence crosses a grace period.
 
